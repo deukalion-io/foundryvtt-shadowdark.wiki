@@ -1,7 +1,7 @@
 ## Description
 The identify feature allows GMs to designate items of certain types as "unidentified".
 
-In an unidentified state, item effects are disabled and certain UI elements are hidden from the Player. When the GM unchecks the item's `Unidentified` checkbox:
+When the `Unidentified` checkbox is checked, the item assumes an unidentified state: item effects are disabled and certain UI elements are hidden from the Player. When the GM unchecks the item's `Unidentified` checkbox:
 - the item's name is replaced with the `Identified Name`
 - the `Identified Description` is appended to the item's Description
 - item effects are enabled
