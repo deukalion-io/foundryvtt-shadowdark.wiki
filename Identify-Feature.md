@@ -7,6 +7,8 @@ When the `Unidentified` checkbox is checked, the item assumes an unidentified st
 - item effects are enabled
 - certain UI elements become visible to the Player.
 
+If an unidentified Potion is used by the Player, the `Identified Description` is appended to the item Description prior to outputting the Chat card.
+
 ## Identifiable Item Types
 - Armor
 - Basic
