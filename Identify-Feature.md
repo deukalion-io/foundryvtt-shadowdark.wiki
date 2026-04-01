@@ -5,7 +5,7 @@ In an unidentified state, item effects are disabled and certain UI elements are 
 - the item's name is replaced with the `Identified Name`
 - the `Identified Description` is appended to the item's Description
 - item effects are enabled
-- certain UI elements become visible.
+- certain UI elements become visible to the Player.
 
 ### Identifiable Item Types
 - Armor
