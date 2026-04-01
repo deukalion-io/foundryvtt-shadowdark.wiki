@@ -7,7 +7,7 @@ In an unidentified state, item effects are disabled and certain UI elements are 
 - item effects are enabled
 - certain UI elements become visible to the Player.
 
-### Identifiable Item Types
+## Identifiable Item Types
 - Armor
 - Basic
 - Potion
@@ -15,9 +15,9 @@ In an unidentified state, item effects are disabled and certain UI elements are 
 - Wand
 - Weapon
 
-### UI Element Visibility
+## UI Element Visibility
 
-#### Armor, Basic, and Weapon
+### Armor, Basic, and Weapon
 
 UI Element | GM | Player
 -- | -- | --
@@ -27,14 +27,14 @@ Identify Tab | Visible if Unidentified checked | Always hidden
 Magic Item checkbox | Always visible | Hidden until Identified
 Unidentified checkbox | Always visible | Always hidden
 
-#### Potion
+### Potion
 As in first table with the following overrides.
 UI Element | GM | Player
 -- | -- | --
 Effects Tab | Always visible | Hidden until Identified
 Magic Item checkbox | Not present | Not present
 
-#### Scroll and Wand
+### Scroll and Wand
 As in first table with the following overrides and additions.
 UI Element | GM | Player
 -- | -- | --
