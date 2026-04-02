@@ -1,11 +1,17 @@
 ## Description
 The identify feature allows GMs to designate items of certain types as "unidentified".
 
-When the `Unidentified` checkbox is checked, the item assumes an unidentified state: item effects are disabled and certain UI elements are hidden from the Player. When the GM unchecks the item's `Unidentified` checkbox:
-- the item's name is replaced with the `Identified Name`
-- the `Identified Description` is appended to the item's Description
+When the GM **checks** the item's `Unidentified` checkbox:
+- item effects are disabled
+- certain Item Sheet UI elements are hidden from the Player (see below)
+- spells from Scrolls and Wands are not output to the **Spells from Items** section on the Spells tab of the Player Sheet
+- item effects are not output to the **Active Effects** section on the Effects tab of the Player Sheet.
+
+When the GM **unchecks** the item's `Unidentified` checkbox:
 - item effects are enabled
-- certain UI elements become visible to the Player.
+- certain UI elements become visible to the Player
+- the item's name is replaced with the `Identified Name`
+- the `Identified Description` is appended to the item's `Description`.
 
 If an unidentified Potion is used by the Player, the `Identified Description` is appended to the item Description prior to outputting the Chat card.
 
