@@ -17,7 +17,7 @@ If an unidentified Potion is used by the Player, the `Identified Description` is
 - Wand
 - Weapon
 
-## UI Element Visibility
+## Item UI Element Visibility
 
 ### Armor, Basic, and Weapon
 
