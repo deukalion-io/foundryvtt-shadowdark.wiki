@@ -7,4 +7,8 @@
 - Find the fastest combatant, shift everyone below its index off and push to bottom
 <img width="318" height="129" alt="3" src="https://github.com/user-attachments/assets/a1777a33-35bd-4241-8cb7-de5c34108877" />
 
+- NPCs inserted
+<img width="487" height="197" alt="4" src="https://github.com/user-attachments/assets/ee353e87-d2d4-4f5c-9eab-23c75b30199b" />
+
+
 "Clockwise order" = alphabetical order of PCs, followed by representative NPC. If an NPC won initiative, PCs would follow in alpha order.
