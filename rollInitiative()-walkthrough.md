@@ -1,4 +1,4 @@
-- Rollers and NPCs get pushed into separate arrays. `rollers` gets sorted alphabetically, NPC's by dex mod:
+- Rollers and NPCs get pushed into separate arrays. `rollers` gets sorted alphabetically, NPCs by dex mod:
 <img width="303" height="112" alt="1" src="https://github.com/user-attachments/assets/9a86250c-a15c-417c-b6dd-5fe7dc1f4619" />
 
 - Single representative NPC (fastest) pushed onto rollers: remaining NPCs inserted (ordered by dex mod) after it later
