@@ -1,4 +1,4 @@
-Drag Actor "Creeg Greythorn" onto the canvas. Open the character sheet and click *Copy Document UUID* by his name in the upper left. `Actor.GePnhGZOJMMbjg7s` is copied to the clipboard. `Actor` is the _Document Name_, `GePnhGZOJMMbjg7s` is the _Document ID_ (unique within the `Actor` Collection). Your _Document ID_ will be different.
+Drag Actor "Creeg Greythorn" onto the canvas. Open the character sheet and click *Copy Document UUID* by his name in the upper left. `Actor.GePnhGZOJMMbjg7s` is copied to the clipboard. `Actor` is the _Document Name_, `GePnhGZOJMMbjg7s` is the _Document ID_ (unique within the [Actor](https://foundryvtt.com/api/classes/foundry.documents.Actor.html) [Collection](https://foundryvtt.com/api/classes/foundry.utils.Collection.html)). Your _Document ID_ will be different.
 
 In the Foundry Developer Tools console, enter (using your copied UUID):
 ```
@@ -8,19 +8,21 @@ then:
 ```
 creeg
 ```
-and click the dropdown arrow next to `ActorSD`. `creeg`'s properties are revealed. There are a lot! Creeg's a complex guy. Let's use [destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring) to just look at a few:
+and click the dropdown arrow next to `ActorSD`. `creeg`'s properties are revealed. There are a lot! Creeg's a complex guy. We just want to look at few:
 ```
-const {name, system, type, statuses} = creeg
+creeg.name
 ```
-Now we can type `name` into the console and see it return Creeg's full name. Could also type:
+gives us his full name. We could type:
 ```
 creeg.name = 'Martin Rast'
 ```
-and change his name to a well-known thief. It doesn't change automatically in the sheet, so let's force the sheet to re-render:
+and change his name to an infamous thief. It doesn't change automatically in the character sheet, so let's re-render it:
 ```
 creeg.sheet.render()
 ```
-You'd better change it back before he uses Magic Missile.
-
-
-
+We'd better change it back before he casts Magic Missile.
+```
+creeg.name = "Creeg Greythorn"; creeg.sheet.render()
+```
+---
+Let's look at `system`. 
