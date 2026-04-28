@@ -16,7 +16,7 @@ Let's go back to Effects:
 
 The black checkmark icons tell us all of these AEs are active. We can disable them if we want. 
 
-It looks like the Stout Talent is giving Jorbin two different effects. Let's click on the Edit Effect icon on E.
+It looks like the Stout Talent is giving Jorbin two different effects. Let's click on the Edit Effect icon on Extra HP Max.
 
 <img width="602" height="67" alt="edit-effect" src="https://github.com/user-attachments/assets/8dde03b5-853a-44dd-8dc3-0f678e44c325" />
 
