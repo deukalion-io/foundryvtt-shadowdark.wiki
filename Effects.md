@@ -2,7 +2,7 @@
 > Effect Items will be removed in a future version of the Shadowdark system with the arrival of more robust Active Effect functionality in Foundry 14.
 
 > [!IMPORTANT]
-> _Active Effects_ are different from _Effect Items_. [Read how](FAQ#Whats-the-difference-between-Effects-and-Active-Effects?).
+> _Effect Items_ are different from _Active Effects_. [Read how](FAQ#whats-the-difference-between-an-effect-and-an-active-effect).
 
 An Effect is a Shadowdark system Item that is a container for one or more of Foundry's [[Active Effects]]. Under the hood, Spell Effects, Talents, and Magic Items make use of Effect Items, and independent Effects can be created in Items > Create Item.
 
