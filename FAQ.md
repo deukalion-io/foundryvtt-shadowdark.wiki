@@ -13,9 +13,9 @@ To copy an entity's UUID to your clipboard, click the "passport" icon in the she
 
 "Slugifying" text refers to making it lowercase, replacing spaces with hyphens, and removing special characters. This makes it standardized and digestible for processing by code. Active Effect keys expect slugified names for the names of spells, weapons, armor, etc. For example, the key that powers Creeg Greythorn's _Magic Missile Advantage_ ends with the slugified form of the spell:  `system.roll.spell.advantage.magic-missile`.
 
-## What is an Effect?
+## What's an Effect?
 
-An Effect is a Shadowdark system Item that is a container for one or more of Foundry's [Active Effects](#What-is-an-Active-Effect?). 
+An Effect is a Shadowdark system Item that is a container for one or more of Foundry's [Active Effects](#Whats-an-Active-Effect?). 
 
 Features of Effects:
 - **You can set a duration for how long the Effect lasts.** Note that an Effect with a duration of rounds can only be applied in combat. 
@@ -24,9 +24,9 @@ Features of Effects:
 
 See the [[Effects]] page for more details.
 
-## What is an Active Effect?
+## What's an Active Effect?
 
-An Active Effect (AE) is the native Foundry functionality for modifying the nature/attributes/abilities of an Item or Actor in some way: it functions as a container for one or more _changes_. In the Shadowdark system, AEs are usually wrapped in an [Effect](#What-is-an-Effect?) Item, but can also be applied directly to Actors. When attached to an Item, the Item transfers an AE's changes to the parent Actor whenever the Item is present, equipped, identified, and not stashed.
+An Active Effect (AE) is the native Foundry functionality for modifying the nature/attributes/abilities of an Item or Actor in some way: it functions as a container for one or more _changes_. In the Shadowdark system, AEs are usually wrapped in an [Effect](#Whats-an-Effect?) Item, but can also be applied directly to Actors. When attached to an Item, the Item transfers an AE's changes to the parent Actor whenever the Item is present, equipped, identified, and not stashed.
 
 Features of Active Effects:
 - **You can set multiple changes on an single Active Effect.** A change is a single modification. For example, Jorbin Ironhelm's _Weapon Mastery_ Talent uses a single Active Effect to contain both attack and damage bonuses.
@@ -35,5 +35,5 @@ Features of Active Effects:
 
 See the [[Active Effects]] page for more details.
 
-## What's the relationship between Talents and Effects?
-A Talent is a specific kind of Item offering one or more Active Effects to its possessor. For example, Creeg Greythorn's _Magic Missile Advantage_ Class Talent provides him with Spellcasting Advantage on Spell.
+## What's a Talent?
+A Talent is a specific kind of Item offering one or more Active Effects to its possessor. For example, Creeg Greythorn's _Magic Missile Advantage_ Talent provides him with Spellcasting Advantage on Spell. As in the Shadowdark RPG, the source of a Talent can be Ancestry, Class, or Level.
