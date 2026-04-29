@@ -13,20 +13,12 @@ To copy an entity's UUID to your clipboard, click the "passport" icon in the she
 
 "Slugifying" text refers to making it lowercase, replacing spaces with hyphens, and removing special characters. This makes it standardized and digestible for processing by code. Active Effect keys expect slugified names for the names of spells, weapons, armor, etc. For example, the key that powers Creeg Greythorn's _Magic Missile Advantage_ ends with the slugified form of the spell:  `system.roll.spell.advantage.magic-missile`.
 
-## What's an Effect?
-
-An Effect is a Shadowdark system Item that is a container for one or more of Foundry's [Active Effects](#Whats-an-Active-Effect?). 
-
-Features of Effects:
-- **You can set a duration for how long the Effect lasts.** Note that an Effect with a duration of rounds can only be applied in combat. 
-- **You can specify the category of the Effect (Effect or Condition).** This is an arbitrary logical distinction made with regard to _duration_: effects are considered to be temporary, conditions ongoing. Functionally, the category simply determines where in the Effects tab of the Player sheet the Effect is displayed.
-- **You can add a Effects to Compendiums like any other Item.**
-
-See the [[Effects]] page for more details.
-
 ## What's an Active Effect?
 
-An Active Effect (AE) is the native Foundry functionality for modifying the nature/attributes/abilities of an Item or Actor in some way: it functions as a container for one or more _changes_. In the Shadowdark system, AEs are usually wrapped in an [Effect](#Whats-an-Effect?) Item, but can also be applied directly to Actors. When attached to an Item, the Item transfers an AE's changes to the parent Actor whenever the Item is present, equipped, identified, and not stashed.
+> [!IMPORTANT]
+> _Active Effects_ are different from _Effect Items_. See the [comparison here](#Whats-the-difference-between-Effects-and-Active-Effects?).
+
+An Active Effect (AE) is the native Foundry functionality for modifying the nature/attributes/abilities of an Item or Actor in some way: it functions as a container for one or more _changes_. In the Shadowdark system, AEs are wrapped in an Effect Item, but the possibility exists to attach them directly to Actors. When attached to an Item, the Item transfers an AE's changes to the parent Actor whenever the Item is equipped, identified, and not stashed.
 
 Features of Active Effects:
 - **You can set multiple changes on an single Active Effect.** A change is a single modification. For example, Jorbin Ironhelm's _Weapon Mastery_ Talent uses a single Active Effect to contain both attack and damage bonuses.
@@ -34,3 +26,10 @@ Features of Active Effects:
 - **You can toggle their active state and designate them situational.** Situational AEs will display in the roll dialog box to be optionally applied to combat rolls (e.g., the Knight of St. Ydris' _Demonic Possession_).
 
 See the [[Active Effects]] page for more details.
+
+## What's the difference between Effects and Active Effects?
+
+Effect Items have been necessary containers for holding Active Effects and extending them with the capacity for _duration_. Under the hood, Spell Effects, Talents, and Magic Items make use of Effect Items, and independent Effects can be created in Items > Create Item.
+
+However in recent versions of Foundry, Active Effect functionality has become more robust, and duration is now a core Active Effect property. The _Active Effect Document_, released with Foundry 14 (2026), makes Active Effects first-class citizens, and render the Effect Item unnecessary. Effect Items will be removed in a future version of the Shadowdark system.
+
