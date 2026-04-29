@@ -91,7 +91,7 @@ Notes:
 | Class Ability | `system.roll.ability.bonus.all\|name_of_ability` | Text
 | Class Ability | `system.roll.damage.bonus.all\|name_of_ability` | Text
 | Class Talent | `system.bonus.backstabdice` | Number
-| HP | `system.roll.hp.advantage` | adv: 1<br>disa: -1
+| HP | `system.roll.hp.advantage` | adv: 1<br>dis: -1
 | HP | `system.roll.hp.bonus` | Number
 | Initiative | `system.roll.initiative.advantage` | adv: 1<br>dis: -1
 | Initiative | `system.roll.initiative.bonus` | Number
