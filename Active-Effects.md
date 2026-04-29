@@ -82,7 +82,7 @@ Notes:
 | `system.patron` | UUID
 | `system.renown` | Number
 | `system.slots` | Number
-| `system.spellcastingClasses` | bard \| knight-of-st-ydris \| priest \|seer \| warlock \| witch \| wizard
+| `system.spellcastingClasses` | bard \| knight-of-st-ydris \| priest \| seer \| warlock \| witch \| wizard
 
 ### Roll Keys
 | Type | Key | Value |
