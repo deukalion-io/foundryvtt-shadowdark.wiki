@@ -7,7 +7,7 @@ A UUID (Universal Unique Identifier) is the computer name of an individual thing
 
 To copy an entity's UUID to your clipboard, click the "passport" icon in the sheet header:
 
-<img width="463" height="334" alt="uuid" src="https://github.com/user-attachments/assets/f80b39df-3f43-40fe-9b03-caece279d820" />
+<img width="463" height="334" alt="uuid" src="https://github.com/user-attachments/assets/09f49057-f9e8-4cf9-850a-a64f37def9b3" />
 
 ## What's a slugified name?
 
