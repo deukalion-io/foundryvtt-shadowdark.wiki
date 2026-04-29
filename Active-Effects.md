@@ -84,14 +84,14 @@ Notes:
 ### Roll Keys
 | Type | Key | Value |
 |------|-----|-------|
-| Attack | `system.roll.attack\|melee\|ranged\|.advantage.all\|this\|weapon_type\|name_of_property | advantage: 1<br>disadvantage: -1
-| Attack | `system.roll.attack\|melee\|ranged\|.bonus.all\|this\|weapon_type\|name_of_property | Text
-| Attack | `system.roll.attack\|melee\|ranged\|.damage.all\|this\|weapon_type\|name_of_property | Text
-| Attack | `system.roll.attack\|melee\|ranged\|.extra-damage-die.all\|this\|weapon_type\|name_of_property | Number
-| Attack | `system.roll.attack\|melee\|ranged\|.upgrade-damage-die.all\|this\|weapon_type\|name_of_property | 4 to -4
-| Attack | `system.roll.attack\|melee\|ranged\|.critical-multiplier.all\|this\|weapon_type\|name_of_property | Number
-| Attack | `system.roll.attack\|melee\|ranged\|.critical-threshold.all\|this\|weapon_type\|name_of_property | Number
-| Attack | `system.roll.attack\|melee\|ranged\|.failure-threshold.all\|this\|weapon_type\|name_of_property | Number
+| Attack | `system.roll.attack\|melee\|ranged\|.advantage.all\|this\|weapon_type\|name_of_property` | advantage: 1<br>disadvantage: -1
+| Attack | `system.roll.attack\|melee\|ranged\|.bonus.all\|this\|weapon_type\|name_of_property` | Text
+| Attack | `system.roll.attack\|melee\|ranged\|.damage.all\|this\|weapon_type\|name_of_property` | Text
+| Attack | `system.roll.attack\|melee\|ranged\|.extra-damage-die.all\|this\|weapon_type\|name_of_property` | Number
+| Attack | `system.roll.attack\|melee\|ranged\|.upgrade-damage-die.all\|this\|weapon_type\|name_of_property` | 4 to -4
+| Attack | `system.roll.attack\|melee\|ranged\|.critical-multiplier.all\|this\|weapon_type\|name_of_property` | Number
+| Attack | `system.roll.attack\|melee\|ranged\|.critical-threshold.all\|this\|weapon_type\|name_of_property` | Number
+| Attack | `system.roll.attack\|melee\|ranged\|.failure-threshold.all\|this\|weapon_type\|name_of_property` | Number
 | Class Ability | `system.roll.ability.advantage.all\|name_of_ability` | advantage: 1<br>disadvantage: -1
 | Class Ability | `system.roll.ability.bonus.all\|name_of_ability` | Text
 | Class Ability | `system.roll.damage.bonus.all\|name_of_ability` | Text
@@ -103,8 +103,8 @@ Notes:
 | Spell | `system.roll.spell.advantage.all\|slugified-name-of-spell` | advantage: 1<br>disadvantage: -1
 | Spell | `system.roll.spell.bonus.all\|slugified-name-of-spell` | Number
 | Spell | `system.roll.spell.damage.all\|slugified-name-of-spell` | Number
-| Stats | `system.roll.stat.advantage.all\|str\|dex\|con\|int\|wis\|cha | Number
-| Stats | `system.roll.stat.bonus.all\|str\|dex\|con\|int\|wis\|cha | Number
+| Stats | `system.roll.stat.advantage.all\|str\|dex\|con\|int\|wis\|cha` | Number
+| Stats | `system.roll.stat.bonus.all\|str\|dex\|con\|int\|wis\|cha` | Number
 
 ## Properties List
 
