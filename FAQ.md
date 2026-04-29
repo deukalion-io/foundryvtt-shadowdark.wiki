@@ -5,7 +5,7 @@ A UUID (Universal Unique Identifier) is the computer name of an individual thing
 - Compendium.shadowdark.languages.Item.EP8NdjL8B5xXK7u9
 - JournalEntry.JcWSKvs3qnWJfHqb
 
-To copy an entity's UUID to your clipboard, click the "passport" icon in the sheet header:
+To find an entity's UUID, locate it's sheet in the Foundry sidebar or a Compendium pack. To copy an entity's UUID to your clipboard, click the "passport" icon in the sheet header:
 
 <img width="463" height="334" alt="uuid" src="https://github.com/user-attachments/assets/09f49057-f9e8-4cf9-850a-a64f37def9b3" />
 
