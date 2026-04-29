@@ -15,8 +15,44 @@ The screenshot below shows the AE Panel in the Effects tab of the Player sheet.
 
 ## The AE UI
 
+<img width="562" height="655" alt="ae-ui" src="https://github.com/user-attachments/assets/0ec1ff70-324d-4df4-8ce9-2b133986e337" />
+
+## Attribute Keys
+AE changes require attribute keys that are mapped to fields on the Player sheet. Below is a list of possible keys. Options are separated by the pipe `|` character. To find an entity's UUID, [see the FAQ](#what-is-a-uuid-where-do-i-find-it).
+
+| Key | Value |
+|----|--------|
+| `system.abilities.str\|dex\|con\|int\|wis\|cha.value` | Number
+| `system.ancestry` |UUID|
+| `system.alignment` |lawful \| neutral \| chaotic
+| `system.attributes.ac.value` | Number
+| `system.attributes.ac.this\|armor_base_type\|name_of_property\|unarmored` | Number
+| `system.attributes.hp.max` | Number 
+| `system.attributes.hp.value` | Number
+| `system.background` | UUID
+| `system.class` | UUID
+| `system.coins` | UUID
+| `system.coins.gp\|sp\|cp int` | Number
+| `system.deity` | UUID
 
 
+system.languages: Array < uuid >
+
+system.level.value: int
+
+system.level.xp: int
+
+system.luck.available: int
+
+system.luck.remaining: int
+
+system.patron: uuid
+
+system.renown: int
+
+system.slots: int
+
+system.spellcastingClasses : Array < String >
 
 ## Examples
 ### Know a language
