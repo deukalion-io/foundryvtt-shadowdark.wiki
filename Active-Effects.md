@@ -1,6 +1,7 @@
 An Active Effect (AE) is the native Foundry functionality for modifying the nature/attributes/abilities of an Item or Actor in some way: it functions as a container for one or more _changes_. In the Shadowdark system, AEs are normally wrapped in an Effect Item, but you can also attach them directly to Actors. When attached to an Item, the Item transfers an AE's changes to the parent Actor whenever the Item is equipped, identified, and not stashed.
 
 ## The AE Panel
+
 The screenshot below shows the AE Panel in the Effects tab of the Player sheet. 
 
 <img width="628" height="167" alt="active-effect-panel" src="https://github.com/user-attachments/assets/8f54984a-68a9-4132-8935-5286792a6a81" />
@@ -14,10 +15,13 @@ The screenshot below shows the AE Panel in the Effects tab of the Player sheet.
 7. **Delete Effect.** Click to delete.
 
 ## The AE UI
+
 The screenshot below shows the AE UI. Note that the Duration tab fields are not used (yet) in the Shadowdark system: duration is managed by the wrapping Effect Item.
 
 ### Details Tab
+
 <img width="562" height="655" alt="ae-ui" src="https://github.com/user-attachments/assets/0ec1ff70-324d-4df4-8ce9-2b133986e337" />
+
 1. **Icon.** Click to change.
 2. **Icon Tint Color.** Applies selected color to Status Condition icon (if selected).
 3. **Effect Description.** On Talents tab of Player sheet, displays on  when Talent name is clicked and in chat when Talent icon is clicked.
@@ -26,7 +30,9 @@ The screenshot below shows the AE UI. Note that the Duration tab fields are not 
 6. **Status Conditions.** Applies the selected Status Conditions to the Actor and icons to the token.
 
 ### Changes Tab
+
 <img width="558" height="305" alt="changes-tab" src="https://github.com/user-attachments/assets/64781ff6-bd31-40c9-8f98-86dd10c55cc7" />
+
 1. **Attribute Key.** Tells the system where to look for the change. See Attribute Keys tables below.
 2. **Change Mode.** How the change will be applied. Usually this will be _Add_. A thief's _Backstab_ might use _Multiply_, and a cursed item might _Override_ an stat score.
 3. **Value.** The text, UUID, or number value that the change will apply.
@@ -34,13 +40,16 @@ The screenshot below shows the AE UI. Note that the Duration tab fields are not 
 5. **Add Change icon.** Click to add another change.
 
 ## Attribute Keys
+
 AE changes require attribute keys that are mapped to fields on the Player sheet. Below is a list of possible keys. Options are separated by the pipe `|` character. 
+
 > [!IMPORTANT]
 > - Formulas can be used but they must resolve to a number, e.g., `1 + floor(@level.value / 2)`.
 > - [How to find an entity's UUID](FAQ#what-is-a-uuid-where-do-i-find-it) 
 > - [How to slugify a spell name](FAQ#whats-a-slugified-name) 
 
 ### Character Keys
+
 | Key | Value |
 |----|--------|
 | `system.abilities.str\|dex\|con\|int\|wis\|cha.value` | Number
