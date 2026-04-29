@@ -131,8 +131,6 @@ Notes:
 | Weapon | two-handed
 | Weapon | versatile
 
-## Conditions
-
 ## Examples
 ### Know a language
 - Attribute Key: system.languages
