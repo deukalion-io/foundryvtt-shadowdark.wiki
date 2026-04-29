@@ -34,6 +34,3 @@ Features of Active Effects:
 - **You can toggle their active state and designate them situational.** Situational AEs will display in the roll dialog box to be optionally applied to combat rolls (e.g., the Knight of St. Ydris' _Demonic Possession_).
 
 See the [[Active Effects]] page for more details.
-
-## What's a Talent?
-A Talent is a specific kind of Item offering one or more Active Effects to its possessor. For example, Creeg Greythorn's _Magic Missile Advantage_ Talent provides him with Spellcasting Advantage on Spell. As in the Shadowdark RPG, the source of a Talent can be Ancestry, Class, or Level.
