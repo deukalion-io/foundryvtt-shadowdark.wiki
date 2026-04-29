@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> _Effect Items_ are different from _Active Effects_. [Read how](FAQ#whats-the-difference-between-an-effect-and-an-active-effect).
+
 An Active Effect (AE) is the native Foundry functionality for modifying the nature/attributes/abilities of an Item or Actor in some way: it functions as a container for one or more _changes_. In the Shadowdark system, AEs are normally wrapped in an Effect Item, but you can also attach them directly to Actors. When attached to an Item, the Item transfers an AE's changes to the parent Actor whenever the Item is equipped, identified, and not stashed.
 
 ## The AE Panel
