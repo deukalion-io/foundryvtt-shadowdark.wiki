@@ -36,4 +36,4 @@ Features of Active Effects:
 See the [[Active Effects]] page for more details.
 
 ## What's the relationship between Talents and Effects?
-A Talent is a specific kind of Item offering particular Active Effects to its possessor. For example, Creeg Greythorn's _Magic Missile Advantage_ Class Talent provides him with Spellcasting Advantage on Spell.
+A Talent is a specific kind of Item offering one or more Active Effects to its possessor. For example, Creeg Greythorn's _Magic Missile Advantage_ Class Talent provides him with Spellcasting Advantage on Spell.
