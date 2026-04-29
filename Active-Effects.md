@@ -26,7 +26,7 @@ The screenshot below shows the AE UI. Note that the Duration tab fields are not 
 <img width="562" height="655" alt="ae-ui" src="https://github.com/user-attachments/assets/0ec1ff70-324d-4df4-8ce9-2b133986e337" />
 
 1. **Icon.** Click to change.
-2. **Icon Tint Color.** Applies selected color to Status Condition icon (if selected).
+2. **Icon Tint Color.** Applies selected color to AE icon on token.
 3. **Effect Description.** On Talents tab of Player sheet, displays on  when Talent name is clicked and in chat when Talent icon is clicked.
 4. **Effect Suspended.** Check to disable effect. This checkbox corresponds with _Toggle Effect_ in AE Panel.
 5. **Apply Effect to Actor.** Applies the AE changes to the Actor possessing the AE. Should always be checked.
@@ -130,6 +130,8 @@ Notes:
 | Weapon | thrown
 | Weapon | two-handed
 | Weapon | versatile
+
+## Conditions
 
 ## Examples
 ### Know a language
