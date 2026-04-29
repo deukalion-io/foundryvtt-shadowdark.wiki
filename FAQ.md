@@ -9,6 +9,10 @@ To copy an entity's UUID to your clipboard, click the "passport" icon in the she
 
 <img width="463" height="334" alt="uuid" src="https://github.com/user-attachments/assets/f80b39df-3f43-40fe-9b03-caece279d820" />
 
+## What's a slugified name?
+
+"Slugifying" text refers to making it lowercase, replacing spaces with hyphens, and removing special characters. This makes it standardized and digestible for processing by code. Active Effects keys expect slugified names for the names of spells, weapons, armor, etc. For example, the key for the Active Effect that powers Creeg Greythorn's _Magic Missile Advantage_ ends with the slugified form of the spell:  `system.roll.spell.advantage.magic-missile`.
+
 ## What is an Effect?
 
 An Effect is a Shadowdark system Item that is a container for one or more of Foundry's [Active Effects](#What-is-an-Active-Effect?). 
@@ -18,7 +22,7 @@ Features of Effects:
 - **You can specify the category of the Effect (Effect or Condition).** This is an arbitrary logical distinction made with regard to _duration_: effects are considered to be temporary, conditions ongoing. Functionally, the category simply determines where in the Effects tab of the Player sheet the Effect is displayed.
 - **You can add a Effects to Compendiums like any other Item.**
 
-See the [[Effect]] page for more details.
+See the [[Effects]] page for more details.
 
 ## What is an Active Effect?
 
@@ -27,8 +31,9 @@ An Active Effect (AE) is the native Foundry functionality for modifying the natu
 Features of Active Effects:
 - **You can set multiple changes on an single Active Effect.** A change is a single modification. For example, Jorbin Ironhelm's _Weapon Mastery_ Talent uses a single Active Effect to contain both attack and damage bonuses.
 - **You can use them to apply Status Effects.** In fact, when a Status Effect is applied by right-clicking on the token, a new Active Effect is created on and applied to the Actor.
-- **You can toggle their state and designate them situational.** 
+- **You can toggle their active state and designate them situational.** Situational AEs will display in the roll dialog box to be optionally applied to combat rolls (e.g., the Knight of St. Ydris' _Demonic Possession_).
 
+See the [[Active Effects]] page for more details.
 
 ## What's the relationship between Talents and Effects?
-A Talent is a specific kind of Item that offer particular Effects (which, in turn,  
+A Talent is a specific kind of Item offering particular Active Effects to its possessor. For example, Creeg Greythorn's _Magic Missile Advantage_ Class Talent provides him with Spellcasting Advantage on Spell.
