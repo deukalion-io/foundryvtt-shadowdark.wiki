@@ -43,8 +43,15 @@ The screenshot below shows the AE UI. Note that the Duration tab fields are not 
 
 AE changes require attribute keys that are mapped to fields on the Player sheet. Below is a list of possible keys. Options are separated by the pipe `|` character. 
 
-> [!IMPORTANT]
-> - Formulas can be used but they must resolve to a number, e.g., `1 + floor(@level.value / 2)`.
+Notes:
+
+
+
+> [!NOTE]
+- Formulas can be used but must resolve to a number, e.g., `1 + floor(@level.value / 2)`.
+- `all` means "all weapons/armor of that type", etc.
+- `this` means "only applies when this particular weapon/ability is used"
+- `attack` is inclusive of both `melee` and `ranged`.
 > - [How to find an entity's UUID](FAQ#what-is-a-uuid-where-do-i-find-it) 
 > - [How to slugify a spell name](FAQ#whats-a-slugified-name) 
 
@@ -77,54 +84,29 @@ AE changes require attribute keys that are mapped to fields on the Player sheet.
 ### Roll Keys
 | Type | Key | Value |
 |------|-----|-------|
+| Attack | `system.roll.attack\|melee\|ranged\|.advantage.all\|this\|weapon_type\|name_of_property | advantage: 1<br>disadvantage: -1
+| Attack | `system.roll.attack\|melee\|ranged\|.bonus.all\|this\|weapon_type\|name_of_property | Text
+| Attack | `system.roll.attack\|melee\|ranged\|.damage.all\|this\|weapon_type\|name_of_property | Text
+| Attack | `system.roll.attack\|melee\|ranged\|.extra-damage-die.all\|this\|weapon_type\|name_of_property | Number
+| Attack | `system.roll.attack\|melee\|ranged\|.upgrade-damage-die.all\|this\|weapon_type\|name_of_property | 4 to -4
+| Attack | `system.roll.attack\|melee\|ranged\|.critical-multiplier.all\|this\|weapon_type\|name_of_property | Number
+| Attack | `system.roll.attack\|melee\|ranged\|.critical-threshold.all\|this\|weapon_type\|name_of_property | Number
+| Attack | `system.roll.attack\|melee\|ranged\|.failure-threshold.all\|this\|weapon_type\|name_of_property | Number
+| Class Ability | `system.roll.ability.advantage.all\|name_of_ability` | advantage: 1<br>disadvantage: -1
+| Class Ability | `system.roll.ability.bonus.all\|name_of_ability` | Text
+| Class Ability | `system.roll.damage.bonus.all\|name_of_ability` | Text
+| Class Talent | `system.bonus.backstabdice` | Number
+| HP | `system.roll.hp.advantage` | advantage: 1<br>disadvantage: -1
+| HP | `system.roll.hp.bonus` | Number
+| Initiative | `system.roll.initiative.advantage` | advantage: 1<br>disadvantage: -1
+| Initiative | `system.roll.initiative.bonus` | Number
 | Spell | `system.roll.spell.advantage.all\|slugified-name-of-spell` | advantage: 1<br>disadvantage: -1
+| Spell | `system.roll.spell.bonus.all\|slugified-name-of-spell` | Number
+| Spell | `system.roll.spell.damage.all\|slugified-name-of-spell` | Number
+| Stats | `system.roll.stat.advantage.all\|str\|dex\|con\|int\|wis\|cha | Number
+| Stats | `system.roll.stat.bonus.all\|str\|dex\|con\|int\|wis\|cha | Number
 
-system.roll.spell.bonus.<all|name_of_spell> string
-
-system.roll.spell.damage.<all|name_of_spell> string
-
-Attacks
-system.roll.<attack|melee|ranged>.advantage.<all|this|weapon_type|name_of_property> int < 1 or -1 >
-
-system.roll.<attack|melee|ranged>.bonus.<all|this|weapon_type|name_of_property> string
-
-system.roll.<attack|melee|ranged>.damage.<all|this|weapon_type|name_of_property> string
-
-system.roll.<attack|melee|ranged>.extra-damage-die.<all|this|weapon_type|name_of_property> int
-
-system.roll.<attack|melee|ranged>.upgrade-damage-die.<all|this|weapon_type|name_of_property> int < 4 to -4 >
-
-system.roll.<attack|melee|ranged>.critical-multiplier.<all|this|weapon_type|name_of_property> int
-
-system.roll.<attack|melee|ranged>.critical-threshold.<all|this|weapon_type|name_of_property> int
-
-system.roll.<attack|melee|ranged>.failure-threshold.<all|this|weapon_type|name_of_property> int
-
-Class Abilities
-system.roll.ability.advantage.<all|name_of_ability> int < 1 or -1 >
-
-system.roll.ability.bonus.<all|name_of_ability> string
-
-system.roll.ability.damage.<all|name_of_ability> string
-
-Class Talents
-system.bonus.backstabdice int
-
-HP
-system.roll.hp.advantage int < 1 or -1 >
-
-system.roll.hp.bonus string
-
-Initiative
-system.roll.initiative.advantage int < 1 or -1 >
-
-system.roll.initiative.bonus string
-
-Stats
-system.roll.stat.advantage.<all|str|dex|con|int|wis|cha> int < 1 or -1 >
-
-system.roll.stat.bonus.<all|str|dex|con|int|wis|cha> int
-
+## Properties List
 
 
 ## Examples
