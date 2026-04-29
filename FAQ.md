@@ -13,7 +13,7 @@ To copy an entity's UUID to your clipboard, click the "passport" icon in the she
 
 "Slugifying" text refers to making it lowercase, replacing spaces with hyphens, and removing special characters. This makes it standardized and digestible for processing by code. Active Effect keys expect slugified names for the names of spells, weapons, armor, etc. For example, the key that powers Creeg Greythorn's _Magic Missile Advantage_ ends with the slugified form of the spell:  `system.roll.spell.advantage.magic-missile`.
 
-## What's the difference between Effects and Active Effects?
+## What's the difference between an Effect and an Active Effect?
 
 Effect Items have been necessary containers for holding Active Effects and extending them with the capacity for _duration_. Under the hood, Spell Effects, Talents, and Magic Items make use of Effect Items, and independent Effects can be created in Items > Create Item.
 
