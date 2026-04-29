@@ -107,7 +107,26 @@ Notes:
 | Stats | `system.roll.stat.bonus.all\|str\|dex\|con\|int\|wis\|cha` | Number
 
 ## Properties List
-
+| Type | Property |
+|------|----------|
+| Armor | disadvantage-stealth
+| Armor | disadvantage-swim
+| Armor | no-swim
+| Armor | occupies-one-hand
+| Armor | shield
+| Armor | sundering
+| Weapon | blowgun
+| Weapon | bolas
+| Weapon | breakable
+| Weapon | finesse
+| Weapon | lash
+| Weapon | loading
+| Weapon | returning
+| Weapon | shuriken
+| Weapon | sundering
+| Weapon | thrown
+| Weapon | two-handed
+| Weapon | versatile
 
 ## Examples
 ### Know a language
