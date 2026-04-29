@@ -53,7 +53,7 @@ Notes:
 > - `this` means "only applies when this particular weapon/ability is used"
 > - `attack` is inclusive of both `melee` and `ranged`.
 > - [How to find an entity's UUID](FAQ#what-is-a-uuid-where-do-i-find-it) 
-> - [How to slugify a spell name](FAQ#whats-a-slugified-name) 
+> - [How to slugify a name](FAQ#whats-a-slugified-name) 
 
 ### Character Keys
 
