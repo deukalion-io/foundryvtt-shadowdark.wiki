@@ -63,23 +63,15 @@ Notes:
 | Key | Value |
 |----|--------|
 | `system.abilities.str\|dex\|con\|int\|wis\|cha.value` | Number
-| `system.ancestry` |UUID|
-| `system.alignment` |lawful \| neutral \| chaotic
 | `system.attributes.ac.value` | Number
 | `system.attributes.ac.this\|armor_base_type\|name_of_property\|unarmored` | Number
 | `system.attributes.hp.max` | Number 
 | `system.attributes.hp.value` | Number
-| `system.background` | UUID
-| `system.class` | UUID
-| `system.coins` | UUID
-| `system.coins.gp\|sp\|cp int` | Number
-| `system.deity` | UUID
 | `system.languages` | UUID
 | `system.level.value` | Number
 | `system.level.xp` | Number
 | `system.luck.available` | Number
 | `system.luck.remaining` | Number
-| `system.patron` | UUID
 | `system.renown` | Number
 | `system.slots` | Number
 | `system.spellcastingClasses` | bard \| knight-of-st-ydris \| priest \| seer \| warlock \| witch \| wizard
