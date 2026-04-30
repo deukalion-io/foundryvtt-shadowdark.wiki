@@ -43,14 +43,9 @@ The table below lists available properties to set on the `rollConfig` object.
 | Advantage system | `advantage` | number | 1 (advantage) \| 0 (normal) \| -1 (disadvantage)
 | Roll Tooltips | `tooltips` | string | Comma-separated descriptor strings
 | Reroll flag | `reroll` | boolean | True when roll is a re-roll
+| Damage Roll only | `criticalHit` | boolean | True when the paired mainRoll was a critical
+| Damage Roll only | `criticalMultiplier` | number | Damage multiplier on critical (e.g. 2)
+| Damage Roll only | `needed` | boolean | Whether to display the damage roll on the card
+| Render only (not used for rolling) | `html` | string | Rendered roll HTML injected by ChatSD
+| Render only (not used for rolling) | `success` | boolean | Whether the roll beat the DC (`mainRoll` only)
 
-
-
-  // damageRoll-only fields
-  "criticalHit": "boolean",        // true when the paired mainRoll was a crit
-  "criticalMultiplier": "number",  // damage multiplier on crit (e.g. 2)
-  "needed": "boolean",             // whether to display the damage roll on the card
-
-  // Populated during render (not used for rolling)
-  "html": "string",           // rendered roll HTML injected by ChatSD
-  "success": "boolean"        // whether the roll beat the DC (mainRoll only)
