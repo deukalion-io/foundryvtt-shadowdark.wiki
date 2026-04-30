@@ -79,14 +79,14 @@ Notes:
 ### Roll Keys
 | Type | Key | Value |
 |------|-----|-------|
-| Attack | `system.roll.attack\|melee\|ranged\|.advantage.all\|this\|weapon_type\|name_of_property` | adv: 1<br>dis: -1
-| Attack | `system.roll.attack\|melee\|ranged\|.bonus.all\|this\|weapon_type\|name_of_property` | Text
-| Attack | `system.roll.attack\|melee\|ranged\|.damage.all\|this\|weapon_type\|name_of_property` | Text
-| Attack | `system.roll.attack\|melee\|ranged\|.extra-damage-die.all\|this\|weapon_type\|name_of_property` | Number
-| Attack | `system.roll.attack\|melee\|ranged\|.upgrade-damage-die.all\|this\|weapon_type\|name_of_property` | 4 to -4
-| Attack | `system.roll.attack\|melee\|ranged\|.critical-multiplier.all\|this\|weapon_type\|name_of_property` | Number
-| Attack | `system.roll.attack\|melee\|ranged\|.critical-threshold.all\|this\|weapon_type\|name_of_property` | Number
-| Attack | `system.roll.attack\|melee\|ranged\|.failure-threshold.all\|this\|weapon_type\|name_of_property` | Number
+| Attack | `system.roll.attack\|melee\|ranged.advantage.all\|this\|weapon_type\|name_of_property` | adv: 1<br>dis: -1
+| Attack | `system.roll.attack\|melee\|ranged.bonus.all\|this\|weapon_type\|name_of_property` | Text
+| Attack | `system.roll.attack\|melee\|ranged.damage.all\|this\|weapon_type\|name_of_property` | Text
+| Attack | `system.roll.attack\|melee\|ranged.extra-damage-die.all\|this\|weapon_type\|name_of_property` | Number
+| Attack | `system.roll.attack\|melee\|ranged.upgrade-damage-die.all\|this\|weapon_type\|name_of_property` | 4 to -4
+| Attack | `system.roll.attack\|melee\|ranged.critical-multiplier.all\|this\|weapon_type\|name_of_property` | Number
+| Attack | `system.roll.attack\|melee\|ranged.critical-threshold.all\|this\|weapon_type\|name_of_property` | Number
+| Attack | `system.roll.attack\|melee\|ranged.failure-threshold.all\|this\|weapon_type\|name_of_property` | Number
 | Class Ability | `system.roll.ability.advantage.all\|name_of_ability` | adv: 1<br>dis: -1
 | Class Ability | `system.roll.ability.bonus.all\|name_of_ability` | Text
 | Class Ability | `system.roll.damage.bonus.all\|name_of_ability` | Text
