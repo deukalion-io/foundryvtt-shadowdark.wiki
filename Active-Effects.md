@@ -19,7 +19,7 @@ The screenshot below shows the AE Panel in the Effects tab of the Player sheet.
 
 ## The AE UI
 
-The screenshot below shows the AE UI. Note that the Duration tab fields are not used (yet) in the Shadowdark system: duration is managed by the wrapping Effect Item.
+The screenshot below shows the AE UI. Note that the Duration tab fields are not used (yet) in the Shadowdark system: duration is managed by the wrapping [Effect Item|Effects].
 
 ### Details Tab
 
