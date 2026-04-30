@@ -141,7 +141,7 @@ Cursed item using Override.
 - Priority: `50` (default so it's applied last)
 
 ### Increased weapon damage with HP loss
-+1 to both melee and weapon damage using any weapon for every 10 HP lost to a maximum of +3.
++1 to both melee and ranged damage using any weapon for every 10 HP lost to a maximum of +3.
 - Attribute Key: `system.roll.attack.damage.all`
 - Change Mode: `Add`
 - Value: `min(3, max(0, floor((@attributes.hp.max - @attributes.hp.value) / 10)))`
