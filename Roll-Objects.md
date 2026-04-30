@@ -7,10 +7,10 @@ The table below lists available properties to set on the `rollConfig` object.
 | Actor | actorId | string (UUID) | Rolling Actor (required)
 | Actor | itemUuid | string (UUID) | Weapon/Spell/Item being used (optional)
 | Actor | targetUuid | string (UUID) | Target Token/Document (optional)
-| Roll presentation | type | string | "check" | "attack" | "spell" | "ability"
+| Roll presentation | type | string | "check" \| "attack" \| "spell" \| "ability"
 | Roll presentation | heading | string | Display heading (localization key or plain string)
 | Roll presentation | title | string | Secondary title
-| Roll presentation | rollMode | string | CONST.DICE_ROLL_MODES: "public" | "private" | "blind" | "self"
+| Roll presentation | rollMode | string | CONST.DICE_ROLL_MODES: "public" \| "private" \| "blind" \| "self"
 | Roll presentation | skipPrompt | boolean | Skip the roll dialog and roll immediately
 | Roll presentation | descriptions | ["string"] | Array of HTML description strings shown on card
 | Situational effects | situational | ["string (UUID)"] | Available situational effect UUIDs
