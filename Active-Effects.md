@@ -13,7 +13,7 @@ The screenshot below shows the AE Panel in the Effects tab of the Player sheet.
 2. **Add Active Effect icon.** Click this to open the AE UI to create a new AE.
 3. **Source**. The origin of the AE. In this example, _Mighty_ is an Ancestry Talent. The Talent type is shown on the Talents tab of the Player sheet.
 4. **Toggle Active Effect.** Click to enable/disable the AE. This button corresponds with _Effect Suspended_ in AE UI.
-5. **Toggle Situational.** Click to enable/disable the AE's situational status. Enabled makes the AE optionally applicable in the attack roll dialog.
+5. **Toggle Situational.** Click to enable/disable the AE's situational status. Enabled makes the AE optionally applicable in the attack roll dialog. For example, a `+2 vs. Giants` AE isn't applicable for every attack: the situational property makes the AE available to apply when it is.
 6. **Edit Active Effect.** Click to open the AE UI.
 7. **Delete Active Effect.** Click to delete.
 
