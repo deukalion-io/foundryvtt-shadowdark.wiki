@@ -56,7 +56,7 @@ Notes:
 > - `this` means "only applies when this particular weapon/ability is used"
 > - `attack` is inclusive of both `melee` and `ranged`.
 > - If an AE requires a UUID: [How to find an entity's UUID](FAQ#what-is-a-uuid-where-do-i-find-it) 
-> - Many [How to slugify a name](FAQ#whats-a-slugified-name) 
+> - Many AEs require the slugified name: [How to slugify a name](FAQ#whats-a-slugified-name) 
 
 ### Character Keys
 
