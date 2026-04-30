@@ -44,7 +44,7 @@ The screenshot below shows the AE UI. Note that the Duration tab fields are not 
 
 ## Attribute Keys
 
-AE changes require attribute keys that are mapped to fields on the Player sheet. Below is a list of possible keys. Options are separated by the pipe `|` character. 
+AE changes require attribute keys that are mapped to fields on the Actor's sheet. Below is a list of possible keys. Options are separated by the pipe `|` character. 
 
 > [!NOTE]
 > - `all` means "all weapons/armor of that type".
