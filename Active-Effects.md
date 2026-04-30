@@ -55,8 +55,8 @@ Notes:
 > - `all` means "all weapons/armor of that type", etc.
 > - `this` means "only applies when this particular weapon/ability is used"
 > - `attack` is inclusive of both `melee` and `ranged`.
-> - [How to find an entity's UUID](FAQ#what-is-a-uuid-where-do-i-find-it) 
-> - [How to slugify a name](FAQ#whats-a-slugified-name) 
+> - If an AE requires a UUID: [How to find an entity's UUID](FAQ#what-is-a-uuid-where-do-i-find-it) 
+> - Many [How to slugify a name](FAQ#whats-a-slugified-name) 
 
 ### Character Keys
 
@@ -95,9 +95,9 @@ Notes:
 | HP | `system.roll.hp.bonus` | Number
 | Initiative | `system.roll.initiative.advantage` | adv: 1<br>dis: -1
 | Initiative | `system.roll.initiative.bonus` | Number
-| Spell | `system.roll.spell.advantage.all\|slugified-name-of-spell` | adv: 1<br>dis: -1
-| Spell | `system.roll.spell.bonus.all\|slugified-name-of-spell` | Number
-| Spell | `system.roll.spell.damage.all\|slugified-name-of-spell` | Number
+| Spell | `system.roll.spell.advantage.all\|name-of-spell` | adv: 1<br>dis: -1
+| Spell | `system.roll.spell.bonus.all\|name-of-spell` | Number
+| Spell | `system.roll.spell.damage.all\|name-of-spell` | Number
 | Stats | `system.roll.stat.advantage.all\|str\|dex\|con\|int\|wis\|cha` | Number
 | Stats | `system.roll.stat.bonus.all\|str\|dex\|con\|int\|wis\|cha` | Number
 
