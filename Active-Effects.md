@@ -38,7 +38,7 @@ The screenshot below shows the AE UI. Note that the Duration tab fields are not 
 
 1. **Attribute Key.** Tells the system where to look for the change. See Attribute Keys tables below.
 2. **Change Mode.** How the change will be applied. Usually this will be _Add_. A thief's _Backstab_ might use _Multiply_, and a cursed item might _Override_ an stat score.
-3. **Value.** The text, UUID, or number value that the change will apply.
+3. **Value.** The text, UUID, number, or [roll formula-determined](#roll-formulas-variables-and-functions-in-the-value-field) number that the change will apply.
 4. **Priority.** Priority determines the order changes are applied in: the higher the number, the later it applies. A Change Mode of _Override_ defaults to 50 so it overrides anything placed below it. See 
 5. **Add Change icon.** Click to add another change.
 
