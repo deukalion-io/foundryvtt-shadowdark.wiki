@@ -119,7 +119,7 @@ AE changes require attribute keys that are mapped to fields on the Actor's sheet
 | Weapon | versatile
 
 ## Roll Formulas: Variables and Functions in the Value field
-The AE _Value_ field accepts variables that refer to attribute keys (e.g. `@attributes.hp.max`, `@level.value`) and the functions `ceil()` (round down), `floor()` (round up), `min()` (return the lesser of 2 values), and `max()` (return the greater of 2 values). See [Examples](#Examples).
+The AE _Value_ field accepts variables that refer to attribute keys (e.g. `@attributes.hp.max`, `@level.value`) and the functions `ceil()` (round down), `floor()` (round up), `min()` (return the smallest of passed values), and `max()` (return the largest of passed values). See [Examples](#Examples).
 
 > [!IMPORTANT]
 > Make sure to drop the `system` prefix for variables:<br>
@@ -141,10 +141,10 @@ Cursed item using Override.
 - Priority: `50` (default so it's applied last)
 
 ### Increased weapon damage with HP loss
-+1 damage for every 10 HP lost.
++1 damage for every 10 HP lost to a maximum of +3.
 - Attribute Key: `system.roll.melee.damage.this`
 - Change Mode: `Add`
-- Value: `floor((@attributes.hp.max - @attributes.hp.value) / 10)`
+- Value: `min(3, max(0, floor((@attributes.hp.max - @attributes.hp.value) / 10)))`
 - Priority: `20` (default)
 
 ### Increased bastard sword damage when HP <10%.
