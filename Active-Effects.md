@@ -119,7 +119,7 @@ AE changes require attribute keys that are mapped to fields on the Actor's sheet
 | Weapon | versatile
 
 ## Roll Formulas: Variables and Functions in the Value field
-The AE _Value_ field accepts variables that refer to attribute keys (`@attributes.hp.max`, `@level.value`) and the functions `ceil()` (round down), `floor()` (round up), `min()` (return the lesser of 2 values), and `max()` (return the greater of 2 values). See [Examples](#Examples).
+The AE _Value_ field accepts variables that refer to attribute keys (e.g. `@attributes.hp.max`, `@level.value`) and the functions `ceil()` (round down), `floor()` (round up), `min()` (return the lesser of 2 values), and `max()` (return the greater of 2 values). See [Examples](#Examples).
 
 > [!IMPORTANT]
 > Make sure to drop the `system` prefix for variables:<br>
