@@ -34,13 +34,13 @@ The table below lists available properties to set on the `rollConfig` object.
 | Formula | `formula` | string | Full dice formula, e.g.: `d20+5`, `2d6+3`
 | Formula | `formulaBackup` | string | Original formula before user edits in dialog
 | Formula | `modified` | boolean | True if user edited the formula in the dialog
-| Formula | `bonus` | string | Formatted bonus portion: " + 5" | " - 2"
+| Formula | `bonus` | string | Formatted bonus portion: " + 5" \| " - 2"
 | Formula | `label` | string | Display label for the roll row
 | Outcome thresholds | `dc` | number | Difficulty class for success/failure evaluation
 | Outcome thresholds | `canCritical` | boolean | Whether criticals apply
 | Outcome thresholds | `criticalSuccessAt` | number | Die face that triggers a critical (e.g. 20)
 | Outcome thresholds | `criticalFailureAt` | number | Die face that triggers a fumble (e.g. 1)
-| Advantage system | `advantage` | number | 1 (advantage) \| 0 (normal) | -1 (disadvantage)
+| Advantage system | `advantage` | number | 1 (advantage) \| 0 (normal) \| -1 (disadvantage)
 | Roll Tooltips | `tooltips` | string | Comma-separated descriptor strings
 
 
