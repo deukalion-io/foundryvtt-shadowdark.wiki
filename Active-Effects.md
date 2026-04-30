@@ -141,14 +141,14 @@ Cursed item using Override.
 - Priority: `50` (default so it's applied last)
 
 ### Increased weapon damage with HP loss
-+1 damage for every 10 HP lost to a maximum of +3.
-- Attribute Key: `system.roll.melee.damage.this`
++1 to both melee and weapon damage using any weapon for every 10 HP lost to a maximum of +3.
+- Attribute Key: `system.roll.attack.damage.all`
 - Change Mode: `Add`
 - Value: `min(3, max(0, floor((@attributes.hp.max - @attributes.hp.value) / 10)))`
 - Priority: `20` (default)
 
 ### Increased bastard sword damage when HP <10%
-+3 damage when using bastard swords and less than 10% of HP.
++3 melee damage when using bastard swords and less than 10% of HP.
 - Attribute Key: `system.roll.melee.damage.bastard-sword`
 - Change Mode: `Add`
 - Value: `(1 - ceil(min(1, max(0, @attributes.hp.value - floor(@attributes.hp.max * 0.1))))) * 3`
