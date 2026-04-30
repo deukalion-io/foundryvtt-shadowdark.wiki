@@ -147,7 +147,7 @@ Cursed item using Override.
 - Value: `min(3, max(0, floor((@attributes.hp.max - @attributes.hp.value) / 10)))`
 - Priority: `20` (default)
 
-### Increased bastard sword damage when HP <10%.
+### Increased bastard sword damage when HP <10%
 +3 damage when using bastard swords and less than 10% of HP.
 - Attribute Key: `system.roll.melee.damage.bastard-sword`
 - Change Mode: `Add`
