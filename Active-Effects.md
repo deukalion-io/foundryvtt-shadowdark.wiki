@@ -46,10 +46,6 @@ The screenshot below shows the AE UI. Note that the Duration tab fields are not 
 
 AE changes require attribute keys that are mapped to fields on the Player sheet. Below is a list of possible keys. Options are separated by the pipe `|` character. 
 
-Notes:
-
-
-
 > [!NOTE]
 > - Formulas can be used but must resolve to a number, e.g., `1 + floor(@level.value / 2)`.
 > - `all` means "all weapons/armor of that type", etc.
@@ -126,5 +122,13 @@ Notes:
 ## Examples
 ### Know a language
 - Attribute Key: system.languages
-- Change Mode: ADD
+- Change Mode: Add
 - Value: Compendium.shadowdark.languages.Item.hW4BI5ySXhxQiYiV
+- Priority: 20 (default)
+
+### Cursed Item
+Targets CON stat with Override.
+- Attribute Key: system.abilities.con.value
+- Change Mode: Override
+- Value: 8
+- Priority: 50 (default so it's applied last)
