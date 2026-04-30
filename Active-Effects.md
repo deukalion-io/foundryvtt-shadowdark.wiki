@@ -47,12 +47,11 @@ The screenshot below shows the AE UI. Note that the Duration tab fields are not 
 AE changes require attribute keys that are mapped to fields on the Player sheet. Below is a list of possible keys. Options are separated by the pipe `|` character. 
 
 > [!NOTE]
-> - Formulas can be used but must resolve to a number, e.g., `1 + floor(@level.value / 2)`.
 > - `all` means "all weapons/armor of that type", etc.
 > - `this` means "only applies when this particular weapon/ability is used".
 > - `attack` is inclusive of both `melee` and `ranged`.
-> - If an AE requires a UUID: [How to find an entity's UUID](FAQ#what-is-a-uuid-where-do-i-find-it).
 > - Many AEs require the slugified name: [How to slugify a name](FAQ#whats-a-slugified-name).
+> - If an AE requires a UUID: [How to find an entity's UUID](FAQ#what-is-a-uuid-where-do-i-find-it).
 
 ### Character Keys
 
@@ -119,6 +118,14 @@ AE changes require attribute keys that are mapped to fields on the Player sheet.
 | Weapon | two-handed
 | Weapon | versatile
 
+## Roll Formulas: Variables and Functions in the Value field
+The AE _Value_ field accepts variables that refer to attribute keys (`@attributes.hp.max`, `@level.value`) and functions from the JavaScript `Math` object (`ceil`, `floor`). See [Examples](#Examples).
+
+> [!IMPORTANT]
+> Make sure to drop the `system` prefix for variables:<br>
+> ✅ `@attribute.hp.max`<br>
+> ❌ `@system.attribute.hp.max`
+
 ## Examples
 ### Speak Giant
 - Attribute Key: `system.languages`
@@ -134,7 +141,8 @@ Cursed item using Override.
 - Priority: `50` (default so it's applied last)
 
 ### Increased weapon damage with HP loss
++1 for every 10 HP lost.
 - Attribute Key: `system.roll.melee.damage.this`
 - Change Mode: `Add`
-- Value: `floor((@attributes.hp.max - @attributes.hp.value) / 5)`
+- Value: `floor((@attributes.hp.max - @attributes.hp.value) / 10)`
 - Priority: `20` (default)
