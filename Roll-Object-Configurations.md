@@ -42,10 +42,9 @@ The table below lists available properties to set on the `rollConfig` object.
 | Outcome thresholds | `criticalFailureAt` | number | Die face that triggers a fumble (e.g. 1)
 | Advantage system | `advantage` | number | 1 (advantage) \| 0 (normal) \| -1 (disadvantage)
 | Roll Tooltips | `tooltips` | string | Comma-separated descriptor strings
+| Reroll flag | `reroll` | boolean | True when roll is a re-roll
 
 
-  // Reroll flag
-  "reroll": "boolean",        // true when this roll is a reroll
 
   // damageRoll-only fields
   "criticalHit": "boolean",        // true when the paired mainRoll was a crit
