@@ -120,15 +120,21 @@ AE changes require attribute keys that are mapped to fields on the Player sheet.
 | Weapon | versatile
 
 ## Examples
-### Know a language
-- Attribute Key: system.languages
-- Change Mode: Add
-- Value: Compendium.shadowdark.languages.Item.hW4BI5ySXhxQiYiV
-- Priority: 20 (default)
+### Speak Giant
+- Attribute Key: `system.languages`
+- Change Mode: `Add`
+- Value: `Compendium.shadowdark.languages.Item.hW4BI5ySXhxQiYiV`
+- Priority: `20` (default)
 
-### Cursed Item
-Targets CON stat with Override.
-- Attribute Key: system.abilities.con.value
-- Change Mode: Override
-- Value: 8
-- Priority: 50 (default so it's applied last)
+### Lowered CON
+Cursed item using Override.
+- Attribute Key: `system.abilities.con.value`
+- Change Mode: `Override`
+- Value: `8`
+- Priority: `50` (default so it's applied last)
+
+### Increased weapon damage with HP loss
+- Attribute Key: `system.roll.melee.damage.this`
+- Change Mode: `Add`
+- Value: `floor((@attributes.hp.max - @attributes.hp.value) / 5)`
+- Priority: `20` (default)
