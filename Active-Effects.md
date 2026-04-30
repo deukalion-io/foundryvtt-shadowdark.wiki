@@ -12,10 +12,10 @@ The screenshot below shows the AE Panel in the Effects tab of the Player sheet.
 1. **Pre-defined Active Effects**. This dropdown lists common AEs associated with Class, Ancestry, and Talent rolls. Selecting one opens the AE UI with the Change Attribute Key pre-populated (see below).
 2. **Add Active Effect icon.** Click this to open the AE UI to create a new AE.
 3. **Source**. The origin of the AE. In this example, _Mighty_ is an Ancestry Talent. The Talent type is shown on the Talents tab of the Player sheet.
-4. **Toggle Effect.** Click to enable/disable the AE. This button corresponds with _Effect Suspended_ in AE UI.
+4. **Toggle Active Effect.** Click to enable/disable the AE. This button corresponds with _Effect Suspended_ in AE UI.
 5. **Toggle Situational.** Click to enable/disable the AE's situational status. Enabled makes the AE optionally applicable in the attack roll dialog.
-6. **Edit Effect.** Click to open the AE UI.
-7. **Delete Effect.** Click to delete.
+6. **Edit Active Effect.** Click to open the AE UI.
+7. **Delete Active Effect.** Click to delete.
 
 ## The AE UI
 
