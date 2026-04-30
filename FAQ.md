@@ -11,7 +11,7 @@ To find an entity's UUID, locate it's sheet in the Foundry sidebar or a Compendi
 
 ## What's a slugified name?
 
-"Slugifying" text refers to making it lowercase, replacing spaces with hyphens, and removing special characters. This makes it standardized and digestible for processing by code. Active Effect keys expect slugified names for the names of spells, weapons, armor, etc. For example, the key that powers Creeg Greythorn's _Magic Missile Advantage_ ends with the slugified form of the spell:  `system.roll.spell.advantage.magic-missile`.
+"Slugifying" text refers to making it **lowercase**, **replacing spaces with hyphens**, and **removing special characters**. This makes it standardized and digestible for processing by code. Active Effect keys expect slugified names for the names of spells, weapons, armor, etc. For example, the key that powers Creeg Greythorn's _Magic Missile Advantage_ ends with the slugified form of the spell:  `system.roll.spell.advantage.magic-missile`.
 
 ## What's the difference between an Effect and an Active Effect?
 
