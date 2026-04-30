@@ -10,7 +10,7 @@ The table below lists available properties to set on the `rollConfig` object.
 | Roll presentation | type | string | "check" \| "attack" \| "spell" \| "ability"
 | Roll presentation | heading | string | Display heading (localization key or plain string)
 | Roll presentation | title | string | Secondary title
-| Roll presentation | rollMode | string | CONST.DICE_ROLL_MODES: "public" \| "private" \| "blind" \| "self"
+| Roll presentation | rollMode | string | "public" \| "private" \| "blind" \| "self"
 | Roll presentation | skipPrompt | boolean | Skip the roll dialog and roll immediately
 | Roll presentation | descriptions | ["string"] | Array of HTML description strings shown on card
 | Situational effects | situational | ["string (UUID)"] | Available situational effect UUIDs
