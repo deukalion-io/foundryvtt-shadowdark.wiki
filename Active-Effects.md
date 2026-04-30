@@ -27,7 +27,7 @@ The screenshot below shows the AE UI. Note that the Duration tab fields are not 
 
 1. **Icon.** Click to change.
 2. **Icon Tint Color.** Applies selected color to AE icon on token.
-3. **Effect Description.** On Talents tab of Player sheet, displays on  when Talent name is clicked and in chat when Talent icon is clicked.
+3. **Effect Description.** On Talents tab of Player sheet, displays when Talent name is clicked and in chat when Talent icon is clicked.
 4. **Effect Suspended.** Check to disable effect. This checkbox corresponds with _Toggle Effect_ in AE Panel.
 5. **Apply Effect to Actor.** Applies the AE changes to the Actor possessing the AE. Should always be checked.
 6. **Status Conditions.** Applies the selected Status Conditions to the Actor and icons to the token.
