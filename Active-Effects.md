@@ -69,7 +69,7 @@ AE changes require attribute keys that are mapped to fields on the Actor's sheet
 | `system.luck.remaining` | Number
 | `system.renown` | Number
 | `system.slots` | Number
-| `system.spellcastingClasses` | bard \| knight-of-st-ydris \| priest \| seer \| warlock \| witch \| wizard
+| `system.spellcasting.classes` | bard \| knight-of-st-ydris \| priest \| seer \| warlock \| witch \| wizard
 
 ### Roll Keys
 | Type | Key | Value |
