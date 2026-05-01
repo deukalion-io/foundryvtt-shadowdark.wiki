@@ -30,8 +30,8 @@ The table below lists available properties to set on the `rollConfig` object.
 | Context | Property | Type | Description/Options
 |---------|-----------|------|--------------------
 | Formula | `type` | string | `main` (`mainRoll`) \| `damage` (`damageRoll`) — set internally
-| Formula | `base` | string | Base die: `d20`, `d12`, `d8`, `d6`, etc.
-| Formula | `formula` | string | Full dice formula, e.g.: `d20+5`, `2d6+3`
+| Formula | `base` | string | Base die: "d20", "d12", "d8", "d6", etc.
+| Formula | `formula` | string | Full dice formula, e.g.: "d20+5", "2d6+3"
 | Formula | `formulaBackup` | string | Original formula before user edits in dialog
 | Formula | `modified` | boolean | True if user edited the formula in the dialog
 | Formula | `bonus` | string | Formatted bonus portion: "+5", "-2"
