@@ -17,13 +17,13 @@ The table below lists available properties to set on the `rollConfig` object.
 | Situational effects | `selected` | ["string (UUID)"] | Chosen situational effect UUIDs (set in dialog)
 
 `rollConfig` will have both of the following roll sub-objects, both of which share the `rollOptions` schema:
-- `mainRoll`: { /* see rollOptions */ }`
-- `damageRoll`: { /* see rollOptions */ }`
+- `mainRoll`: { /* see [rollOptions](#rollOptions) */ }
+- `damageRoll`: { /* see [rollOptions](#rollOptions) */ }
 
 `rollConfig` will have one of the following sub-objects depending on roll type:
-- `check: { /* see Options: check */ }`
-- `attack: { /* see Options: attack */ }`
-- `cast: { /* see Options: cast */ }`
+- `check`: { /* see [Options](#options-check-attack-cast): `check` */ }
+- `attack`: { /* see [Options](#options-check-attack-cast): `attack` */ }
+- `cast`: { /* see [Options](#options-check-attack-cast): `cast` */ }
 
 ## `rollOptions`
 
