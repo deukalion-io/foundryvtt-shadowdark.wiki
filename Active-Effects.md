@@ -7,15 +7,15 @@ An Active Effect (AE) is the native Foundry functionality for modifying the natu
 
 The screenshot below shows the AE Panel in the Effects tab of the Player sheet. 
 
-<img width="628" height="167" alt="active-effect-panel" src="https://github.com/user-attachments/assets/8f54984a-68a9-4132-8935-5286792a6a81" />
+<img width="651" height="163" alt="ae-panel" src="https://github.com/user-attachments/assets/b9431c9c-8313-435e-9abf-e80c72d005da" />
 
-1. **Pre-defined Active Effects**. This dropdown lists common AEs associated with Class, Ancestry, and Talent rolls. Selecting one opens the AE UI with the Change Attribute Key pre-populated (see below).
-2. **Add Active Effect icon.** Click this to open the AE UI to create a new AE.
+1. **Pre-defined Effects**. This dropdown lists common AEs associated with Class, Ancestry, and Talent rolls. Selecting one opens the AE UI with the Change Attribute Key pre-populated (see below).
+2. **Add Effect icon.** Click this to open the AE UI to create a new AE.
 3. **Source**. The origin of the AE. In this example, _Mighty_ is an Ancestry Talent. The Talent type is shown on the Talents tab of the Player sheet.
-4. **Toggle Active Effect.** Click to enable/disable the AE. This button corresponds with _Effect Suspended_ in AE UI.
+4. **Toggle Effect.** Click to enable/disable the AE. This button corresponds with _Effect Suspended_ in AE UI.
 5. **Toggle Situational.** Click to enable/disable the AE's situational status. Enabled makes the AE optionally applicable in the attack roll dialog. For example, a `+2 vs. Giants` AE isn't applicable for every attack: the situational property makes the AE available to apply when it is.
-6. **Edit Active Effect.** Click to open the AE UI.
-7. **Delete Active Effect.** Click to delete.
+6. **Edit Effect.** Click to open the AE UI.
+7. **Delete Effect.** Click to delete.
 
 ## The AE UI
 
