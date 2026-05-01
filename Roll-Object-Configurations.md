@@ -16,14 +16,14 @@ The table below lists available properties to set on the `rollConfig` object.
 | Situational effects | `situational` | ["string (UUID)"] | Available situational effect UUIDs
 | Situational effects | `selected` | ["string (UUID)"] | Chosen situational effect UUIDs (set in dialog)
 
-`rollConfig` will have one of the following sub-objects depending on roll type:
-- `check: { /* see CheckOptions */ }`
-- `attack: { /* see AttackOptions */ }`
-- `cast: { /* see CastOptions */ }`
-
 `rollConfig` will have both of the following roll sub-objects, both of which share the `rollOptions` schema:
 - `mainRoll`: { /* see rollOptions */ }`
 - `damageRoll`: { /* see rollOptions */ }`
+
+`rollConfig` will have one of the following sub-objects depending on roll type:
+- `check: { /* see Options: check */ }`
+- `attack: { /* see Options: attack */ }`
+- `cast: { /* see Options: cast */ }`
 
 ## `rollOptions`
 
@@ -49,3 +49,19 @@ The table below lists available properties to set on the `rollConfig` object.
 | Render only (not used for rolling) | `html` | string | Rendered roll HTML injected by ChatSD
 | Render only (not used for rolling) | `success` | boolean | Whether the roll beat the DC (`mainRoll` only)
 
+## Options: `check`, `attack`, `cast`
+
+| Context | Property | Type | Description/Options
+|---------|-----------|------|--------------------
+| `check` | `stat` | string | "str" \| "dex" \| "con" \| "int" \| "wis" \| "cha"
+| `attack` | `type` | string | "melee" \| "ranged"
+| `attack` | `handedness` | string | Weapon handedness value from item data
+| `attack` | `range` | string | "close" \| "far" \| Specific range string
+| `attack` | `ammunitionOptions` | ["string (UUID)"] | Array of valid ammo item objects
+| `attack` | `selectedAmmunition` | ["string (UUID)"] | Resolved ammo item chosen in dialog
+| `cast` | `spellUuid` | ["string (UUID)"] | Spell item UUID (required)
+| `cast` | `ability` | string | "str" \| "dex" \| "con" \| "int" \| "wis" \| "cha"
+| `cast` | `focus` | boolean | Whether a spellcasting focus is used
+| `cast` | `range` | string | `spell.system.range`
+| `cast` | `duration` | string | `spell.system.duration`
+| `cast` | `damageType` | string | Damage type or "healing"
