@@ -11,7 +11,7 @@ When the GM **unchecks** the item's `Unidentified` checkbox:
 - item effects are enabled
 - certain UI elements become visible to the Player
 - the item's name is replaced with the `Identified Name`
-- the `Identified Description` is appended to the item's `Description`.
+- the item's `Description` is replaced with the `Identified Description`.
 
 If an unidentified Potion is used by the Player, the `Identified Description` is appended to the item Description prior to outputting the Chat card.
 
