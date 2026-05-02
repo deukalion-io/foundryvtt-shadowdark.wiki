@@ -2,33 +2,34 @@
 
 The `consumable` property provides a per-Item "uses" layer. This has application for single-use physical items (e.g. rations, iron spikes), n/day Talents (e.g. _Omen_, _Demonic Possession_, many others), and multi-use custom magic items.
 
-The schema would reside in the `itemFields.mjs` mixin and a `consumable.mjs` helper module would hold the methods that operate on that data (e.g. `consume()`, `recharge()`), accessible to macros, sheets, etc. These methods should just perform data adjustments: callers make decisions about the results.
+The schema would reside in the `itemFields.mjs` mixin. A `consumable.mjs` helper module, accessible to macros, sheets, etc., would hold methods that operate on that data (e.g. `consume()`, `recharge()`). These methods should just perform data adjustments: callers perform the actions and make decisions about the results.
 
-##
+The new consumable field will absorb:
+- `PhysicalItemSD#quantity` --> `consumable.quantity`
+- `ClassAbilitySD#uses.available/max` --> consumable.uses.available/max`
+- `PhysicalItemSD#isAmmunition` --> `!!consumable.ammoClass`
 
-### Quantity
+### Ammunition
 
+- `ammoClass` becomes an enum on `CONFIG`: "arrow", "crossbow-bolt", "sling-bullet", etc. Any items with `consumable.ammoClass` === "arrow", regardless of Item name, are candidates use by a bow.
+- Spear drops `isAmmunition: true`.
+
+## Schema
 ```
-export default class ClassAbilitySD extends BaseItemSD {
-	static defineSchema() {
-		const schema = {
-			ability: new fields.StringField({
-				initial: "",
-				choices: CONFIG.SHADOWDARK.ABILITY_KEYS,
-				blank: true,
-			}),
-			group: new fields.StringField(),
-			dc: new fields.NumberField({ integer: true, initial: 10, min: 0 }),
-			limitedUses: new fields.BooleanField({initial: false}),
-			loseOnFailure: new fields.BooleanField({initial: true}),
-			lost: new fields.BooleanField({initial: false}),
-			uses: new fields.SchemaField({
-				available: new fields.NumberField({ integer: true, initial: 0, min: 0 }),
-				max: new fields.NumberField({ integer: true, initial: 0, min: 0 }),
-			}),
-		};
-
-		return Object.assign(super.defineSchema(), schema);
-	}
-}
+export const consumable = () => ({
+  consumable: new fields.SchemaField({
+    quantity: new fields.NumberField({ integer: true, initial: 1, min: 0 }),
+    uses: new fields.SchemaField({
+      available: new fields.NumberField({ integer: true, initial: 1, min: 0 }),
+      max:       new fields.NumberField({ integer: true, initial: 1, min: 1 }),
+    }),
+    ammoClass: new fields.StringField({
+      initial: "",
+      choices: ["", ...Object.keys(CONFIG.SHADOWDARK.AMMO_CLASSES)],
+    }),
+    onEmpty:  new fields.StringField({ initial: "keep", choices: [...] }),
+    recharge: new fields.StringField({ initial: "never", choices: [...] }),
+    convertTo: new fields.DocumentUUIDField(),
+  }),
+});
 ```
