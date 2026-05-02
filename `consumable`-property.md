@@ -11,7 +11,7 @@ The new consumable field will absorb:
 
 ### Ammunition
 
-- `ammoClass` becomes an enum on `CONFIG`: "arrow", "crossbow-bolt", "sling-bullet", etc. Any items with `consumable.ammoClass` === "arrow", regardless of Item name, are candidates use by a bow.
+- `ammoClass` becomes an enum on `CONFIG`: "arrow", "crossbow-bolt", "sling-bullet", etc. Any items with `consumable.ammoClass` === "arrow", regardless of Item name, are use candidates for a bow.
 - Spear drops `isAmmunition: true`.
 
 ## Schema
