@@ -6,7 +6,7 @@ The schema would reside in the `itemFields.mjs` mixin. A `consumable.mjs` helper
 
 The new consumable field will absorb:
 - `PhysicalItemSD#quantity` --> `consumable.quantity`
-- `ClassAbilitySD#uses.available/max` --> consumable.uses.available/max`
+- `ClassAbilitySD#uses.available/max` --> `consumable.uses.available/max`
 - `PhysicalItemSD#isAmmunition` --> `!!consumable.ammoClass`
 
 ### Ammunition
