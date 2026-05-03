@@ -3,5 +3,4 @@
 - [[Effects]]
 - [[FAQ]]
 - [[Identify Feature]]
-- [[Roll Object Configurations]]
-- [[Hooks]]
+- [[Advanced Macro Usage]]
