@@ -1,4 +1,6 @@
-## `rollConfig`
+## Roll Object Configurations
+
+### `rollConfig`
 
 The table below lists available properties to set on the `rollConfig` object.
 
@@ -25,7 +27,7 @@ The table below lists available properties to set on the `rollConfig` object.
 - `attack`: { /* see [Options](#options-check-attack-cast): `attack` */ }
 - `cast`: { /* see [Options](#options-check-attack-cast): `cast` */ }
 
-## `rollOptions`
+### `rollOptions`
 
 | Context | Property | Type | Description/Options
 |---------|-----------|------|--------------------
@@ -49,7 +51,7 @@ The table below lists available properties to set on the `rollConfig` object.
 | Render only (not used for rolling) | `html` | string | Rendered roll HTML injected by ChatSD
 | Render only (not used for rolling) | `success` | boolean | Whether the roll beat the DC (`mainRoll` only)
 
-## Options: `check`, `attack`, `cast`
+### Options: `check`, `attack`, `cast`
 
 | Context | Property | Type | Description/Options
 |---------|-----------|------|--------------------
@@ -65,3 +67,15 @@ The table below lists available properties to set on the `rollConfig` object.
 | `cast` | `range` | string | `spell.system.range`
 | `cast` | `duration` | string | `spell.system.duration`
 | `cast` | `damageType` | string | Damage type or "healing"
+
+## Hooks
+
+| Hook Name | Descriptions | Cancellable | Argument
+|-----------|--------------|-------------|---------
+| **SD-Roll-Dialog** | Fires while the roll dialog is being prepared, before it renders. Can be used to modify dialog options such as situational effects, ammunition choices, and roll mode. | No | Argument: `context` (Object) — The prepared render context for the roll dialog
+| **SD-Stat-Check** | Fires after the roll dialog is confirmed, before an ability check is rolled. Applies to both PCs and NPCs. |  Yes — returning `false` aborts the roll | Argument: `context` (Object) — The roll config object
+| **SD-Player-Attack** | Fires after the roll dialog is confirmed, before an attack roll is made. | Yes — returning `false` aborts the roll | Argument: `context` (Object) — The roll config object
+| **SD-Player-Spell** | Fires after the roll dialog is confirmed, before a player casts a spell. | Yes — returning `false` aborts the roll | Argument: `context` (Object) — The roll config object
+| **SD-NPC-Attack** | Fires after the roll dialog is confirmed, before an attack roll is made. | Yes — returning `false` aborts the roll | Argument: `context` (Object) — The roll config object
+| **SD-NPC-Spell-Cast** | Fires after the roll dialog is confirmed, before an NPC casts a spell. | Yes — returning `false` aborts the roll | Argument: `context` (Object) — The roll config object
+| **SD-Player-classAbility** | Fires after the roll dialog is confirmed, before a class ability is used. | Yes — returning `false` aborts the action | Argument: `context` (Object) — The roll config object
