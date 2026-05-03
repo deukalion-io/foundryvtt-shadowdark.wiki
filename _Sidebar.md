@@ -4,3 +4,4 @@
 - [[FAQ]]
 - [[Identify Feature]]
 - [[Roll Object Configurations]]
+- [[Hooks]]
