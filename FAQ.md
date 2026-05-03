@@ -19,3 +19,5 @@ Effect Items have been necessary containers for holding Active Effects and exten
 
 However in recent versions of Foundry, Active Effect functionality has become more robust, and duration is now a core Active Effect property. The _Active Effect Document_, released with Foundry 14 (2026), makes Active Effects first-class citizens, and render the Effect Item unnecessary. Effect Items will be removed in a future version of the Shadowdark system.
 
+## How do I add a custom ammo type, like sling bullets?
+Currently, ammo types listed in the Weapon Item dropdown are collected from Compendiums. Create a custom Compendium and add the new ammo type.
