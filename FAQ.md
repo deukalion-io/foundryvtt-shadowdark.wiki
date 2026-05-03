@@ -1,6 +1,6 @@
 ## What is a UUID? Where do I find it?
 
-A UUID (Universal Unique Identifier) is the computer name of an individual thing (technically _Document_, e.g., Actor, Item, Journal, etc.) in Foundry. UUIDs can be used in Active Effects and Macros to reference those entities in your game. Examples:
+A UUID (Universal Unique Identifier) is the Foundry name of an individual thing (technically _Document_, e.g., Actor, Item, Journal, etc.) in Foundry. UUIDs can be used in Active Effects and Macros to reference those entities in your game. Examples:
 - Actor.FxQrl7ZQCZZ3i6cT
 - Compendium.shadowdark.languages.Item.EP8NdjL8B5xXK7u9
 - JournalEntry.JcWSKvs3qnWJfHqb
